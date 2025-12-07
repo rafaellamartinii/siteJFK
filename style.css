@@ -1,0 +1,73 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f2f2f2;
+}
+
+header {
+  background-color: #feffff;
+  text-align: center;
+  padding: 20px;
+  font-weight: 700;
+}
+
+.nav-link {
+  transition: 0.3s;
+  font-weight: 700;
+}
+
+.nav-link:hover {
+  text-shadow: 0px 0px 6px rgba(255, 255, 255, 0.14);
+  transform: translateY(-2px);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.pacote-detalhes {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.pacote-detalhes img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  object-fit: cover;
+  height: 300px;
+}
+
+.valor {
+  color: #4eace7;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.btn-comprar {
+  background-color: #201fbb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn-comprar:hover {
+  background-color: #3b8bbf;
+}
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}

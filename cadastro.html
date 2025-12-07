@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Novo Usuário</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="cadastro.css">
+</head>
+
+<body>
+
+  <div class="container-cadastro">
+
+    <h2>Cadastro de novo usuário</h2>
+
+    <label class="form-label">Nome completo:</label>
+    <input type="text" class="form-control mb-3">
+
+    <label class="form-label">E-mail:</label>
+    <input type="email" class="form-control mb-3">
+
+    <label class="form-label">Data de nascimento:</label>
+    <input type="date" class="form-control mb-3">
+
+    <label class="form-label">Estado:</label>
+    <select class="form-select mb-3">
+      <option value="" selected disabled>Selecione...</option>
+      <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option>
+      <option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option>
+      <option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option>
+      <option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+      <option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option>
+      <option>SE</option><option>TO</option>
+    </select>
+
+    <label class="form-label">Endereço:</label>
+    <input type="text" class="form-control mb-3">
+
+    <label class="form-label form-check-label mt-2">Sexo:</label><br>
+    <div class="form-check">
+      <input id="masc" type="radio" class="form-check-input" name="sexo" value="masc">
+      <label for="masc" class="form-check-label">Masculino</label>
+    </div>
+    <div class="form-check">
+      <input id="fem" type="radio" class="form-check-input" name="sexo" value="fem">
+      <label for="fem" class="form-check-label">Feminino</label>
+    </div>
+    <br><br>
+
+    <label class="form-label">Categorias de interesse (marque mais de uma):</label><br>
+
+      <input type="checkbox"> Praia
+      <input type="checkbox" class="ms-2"> Campo <input type="checkbox" class="ms-2"> Nacionais
+      <input type="checkbox" class="ms-2"> Internacionais
+      <input type="checkbox" class="ms-2"> Serra
+       <input type="checkbox" class="ms-2"> Cidade 
+      <br><br>
+
+    <label class="form-label">Login:</label>
+    <input type="text" class="form-control mb-3">
+
+    <label class="form-label">Senha:</label>
+    <input type="password" class="form-control mb-4">
+
+    <button type="button" class="btn-custom" onclick="limparInteresses()">Limpar</button>
+    <button class="btn-custom ms-2" onclick="window.location.href='pagamento.html'">
+  Salvar
+    </button>
+     </div>
+      </div>
+    <br><br>
+
+    
+   <script>
+    function limparInteresses() { 
+      const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+      checkboxes.forEach(checkbox => checkbox.checked = false);
+    }   
+    </script>   
+
+
+</body>
+</html>
